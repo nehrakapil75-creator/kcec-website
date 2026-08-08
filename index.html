@@ -1,69 +1,186 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Kapil Computer Education Centre, Nibali, Baghpat - practical computer education and digital skills training.">
 <title>KCEC | Kapil Computer Education Centre</title>
-<meta name="description" content="Kapil Computer Education Centre, Nibali, Baghpat">
 <style>
-:root{--n:#071a4b;--b:#1747b4;--g:#d7ad4b;--l:#f5f7fb}*{box-sizing:border-box;scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;color:#18233a;background:var(--l);line-height:1.6}
-header{position:sticky;top:0;z-index:9;background:#071a4bf7;color:white}.nav{max-width:1150px;margin:auto;padding:10px 20px;display:flex;justify-content:space-between;align-items:center}
-.brand{display:flex;gap:10px;align-items:center}.logo{width:50px;height:50px;border:3px solid var(--g);border-radius:13px;display:grid;place-items:center;color:var(--g);font-weight:900}.brand strong{display:block}.brand small{color:#dbe5ff}
-nav a{color:white;text-decoration:none;margin-left:16px;font-weight:bold;font-size:14px}
-.hero{background:linear-gradient(135deg,var(--n),var(--b));color:white}.hero-in{max-width:1150px;margin:auto;padding:75px 20px;display:grid;grid-template-columns:1.25fr .75fr;gap:35px;align-items:center}
-.badge{color:var(--g);font-weight:800;letter-spacing:1px}h1{font-size:clamp(42px,6vw,70px);line-height:1;margin:15px 0}.hero p{font-size:18px}
-.btn{display:inline-block;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:800;margin:7px 7px 0 0;border:2px solid transparent}.gold{background:var(--g);color:var(--n)}.outline{border-color:white;color:white}
-.card{background:#ffffff16;border:1px solid #ffffff35;border-radius:20px;padding:28px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{text-align:center;background:#ffffff18;padding:14px 5px;border-radius:10px}.stat b{display:block;color:var(--g);font-size:22px}
-section{max-width:1150px;margin:auto;padding:65px 20px}h2{text-align:center;color:var(--n);font-size:35px;margin:0 0 8px}.lead{text-align:center;color:#68738a;max-width:700px;margin:0 auto 30px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.course,form,.verify{background:white;border:1px solid #e1e6ef;border-radius:16px;padding:23px;box-shadow:0 7px 22px #071a4b0c}.course h3{color:var(--b)}.price{font-size:23px;font-weight:800;color:var(--n)}
-.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}input,select,textarea{width:100%;padding:12px;border:1px solid #cbd3e1;border-radius:9px;margin:6px 0 13px;font:inherit}label{font-weight:bold}
-.contact{max-width:none;background:var(--n);color:white}.contact-in{max-width:1150px;margin:auto}.contact h2{color:white}.contactgrid{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:18px}.contact a{color:white}
-.result{display:none;padding:13px;border-radius:9px;margin-top:12px}.ok{background:#e9f8ef;color:#176b3a}.bad{background:#fff0f0;color:#a22}
-footer{text-align:center;background:#04102e;color:#cbd5ef;padding:20px}
-@media(max-width:800px){nav{display:none}.hero-in,.formgrid,.grid,.contactgrid{grid-template-columns:1fr}}
-</style></head>
+:root{--navy:#071b4a;--blue:#0b4fd3;--sky:#eef5ff;--gold:#f4c95d;--text:#172033;--muted:#64748b;--white:#fff;--border:#e5eaf2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--text);background:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:1000;background:rgba(7,27,74,.97);box-shadow:0 4px 18px rgba(0,0,0,.12)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo-mark{width:48px;height:48px;border:2px solid var(--gold);border-radius:12px;display:grid;place-items:center;font-weight:800;color:var(--gold);font-size:14px}
+.logo strong{display:block;font-size:16px;letter-spacing:.4px}
+.logo small{display:block;color:#cbd8f5;font-size:10px;letter-spacing:1.5px}
+nav{display:flex;gap:26px;color:#fff;font-size:14px;font-weight:600}
+nav a:hover{color:var(--gold)}
+.menu{display:none;background:none;border:0;color:white;font-size:27px}
+.hero{background:linear-gradient(135deg,#061844 0%,#0b4fd3 100%);color:#fff;padding:85px 0 90px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px}
+.badge{display:inline-block;background:rgba(244,201,93,.14);border:1px solid rgba(244,201,93,.5);color:#ffe08a;padding:7px 13px;border-radius:30px;font-size:12px;font-weight:700;letter-spacing:1px;margin-bottom:18px}
+h1{font-size:clamp(42px,6vw,70px);line-height:1.02;letter-spacing:-2px;margin-bottom:22px}
+h1 span{color:var(--gold)}
+.hero p{color:#dbe7ff;max-width:650px;font-size:17px;margin-bottom:30px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:10px;font-weight:700;border:1px solid transparent}
+.primary{background:var(--gold);color:#172033}
+.primary:hover{background:#ffd96e}
+.outline{border-color:#a9c1f5;color:#fff}
+.outline:hover{background:rgba(255,255,255,.1)}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:24px;padding:28px;backdrop-filter:blur(8px)}
+.card-top{height:170px;border-radius:18px;background:linear-gradient(135deg,#102c68,#0b4fd3);display:grid;place-items:center;margin-bottom:20px}
+.big-logo{width:110px;height:110px;border:4px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:#fff;font-size:27px;font-weight:900}
+.hero-card h3{font-size:20px;margin-bottom:5px}
+.hero-card p{font-size:13px;margin:0;color:#dce7ff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.stat{background:rgba(255,255,255,.1);padding:15px 8px;text-align:center;border-radius:12px}
+.stat b{display:block;font-size:23px;color:var(--gold)}
+.stat small{font-size:11px;color:#d9e3f8}
+section{padding:82px 0}
+.section-head{text-align:center;max-width:700px;margin:0 auto 42px}
+.section-head .eyebrow{color:var(--blue);font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+.section-head h2{font-size:36px;line-height:1.15;margin:8px 0 12px;color:var(--navy)}
+.section-head p{color:var(--muted)}
+.courses{background:var(--sky)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.course{background:#fff;border:1px solid var(--border);border-radius:17px;padding:25px;transition:.2s;box-shadow:0 8px 25px rgba(13,35,70,.05)}
+.course:hover{transform:translateY(-5px);box-shadow:0 15px 35px rgba(13,35,70,.1)}
+.icon{width:48px;height:48px;border-radius:12px;background:#eaf2ff;color:var(--blue);display:grid;place-items:center;font-size:22px;margin-bottom:17px}
+.course h3{font-size:19px;color:var(--navy);margin-bottom:7px}
+.course p{font-size:14px;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-box{background:var(--navy);color:#fff;border-radius:24px;padding:38px}
+.about-box h3{font-size:28px;margin-bottom:12px}
+.about-box p{color:#d9e3f8}
+.checks{display:grid;gap:13px;margin-top:22px}
+.check{display:flex;gap:10px;align-items:flex-start}
+.check b{color:var(--blue)}
+.contact{background:#f7f9fc}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:25px}
+.info,.form{background:#fff;border:1px solid var(--border);border-radius:18px;padding:28px}
+.info h3,.form h3{color:var(--navy);margin-bottom:15px;font-size:22px}
+.info-item{padding:15px 0;border-bottom:1px solid var(--border)}
+.info-item:last-child{border:0}
+.info-item small{display:block;color:var(--muted);font-size:12px}
+.info-item a{color:var(--blue);font-weight:700}
+form{display:grid;gap:13px}
+input,select,textarea{width:100%;padding:13px 14px;border:1px solid #d9e0ea;border-radius:9px;font:inherit;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--blue)}
+textarea{min-height:110px;resize:vertical}
+.submit{border:0;cursor:pointer;background:var(--blue);color:#fff;padding:14px;border-radius:9px;font-weight:800}
+footer{background:#061536;color:#cbd8f5;padding:30px 0}
+.footer{display:flex;justify-content:space-between;gap:20px;align-items:center}
+footer strong{color:#fff}
+footer small{display:block}
+.float{position:fixed;right:20px;bottom:20px;background:#168c42;color:#fff;padding:13px 17px;border-radius:40px;font-weight:800;box-shadow:0 8px 25px rgba(0,0,0,.2);z-index:999}
+@media(max-width:800px){
+ nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--navy);padding:18px 5%;flex-direction:column;gap:16px}
+ nav.open{display:flex}.menu{display:block}
+ .hero{padding:60px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}
+ .hero-card{max-width:520px;margin:auto}section{padding:65px 0}
+}
+@media(max-width:560px){.grid{grid-template-columns:1fr}h1{font-size:45px}.footer{flex-direction:column;align-items:flex-start}}
+</style>
+</head>
 <body>
-<header><div class="nav"><div class="brand"><div class="logo">KCEC</div><div><strong>KAPIL COMPUTER EDUCATION CENTRE</strong><small>LEARN • PRACTICE • ACHIEVE</small></div></div>
-<nav><a href="#home">Home</a><a href="#courses">Courses</a><a href="#admission">Admission</a><a href="#verify">Certificate</a><a href="#contact">Contact</a></nav></div></header>
+<header>
+<div class="container nav">
+<a class="logo" href="#home"><span class="logo-mark">KCEC</span><span><strong>KAPIL COMPUTER EDUCATION CENTRE</strong><small>LEARN • PRACTICE • ACHIEVE</small></span></a>
+<button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav>
+<a href="#home">Home</a><a href="#courses">Courses</a><a href="#about">About</a><a href="#contact">Admission</a><a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
 
-<section class="hero" id="home"><div class="hero-in"><div><div class="badge">KCEC • NIBALI, UTTAR PRADESH</div>
-<h1>Build Skills.<br>Build Your Future.</h1><p>Practical computer education for students, job seekers and anyone who wants to improve their digital skills.</p>
-<a class="btn gold" href="#courses">Explore Courses</a><a class="btn outline" href="#admission">Admission Enquiry</a></div>
-<div class="card"><div style="text-align:center;font-size:44px;color:#d7ad4b;font-weight:900">KCEC</div><h3 style="text-align:center">Kapil Computer Education Centre</h3><p style="text-align:center">Near Panchayat Ghar, Nibali, Baghpat, Uttar Pradesh – 250601</p>
-<div class="stats"><div class="stat"><b>01+</b>Centre</div><div class="stat"><b>06+</b>Courses</div><div class="stat"><b>100%</b>Practical</div></div></div></div></section>
+<main>
+<section class="hero" id="home">
+<div class="container hero-grid">
+<div>
+<span class="badge">KCEC • NIBALI, BAGHPAT</span>
+<h1>Build Skills.<br><span>Build Your Future.</span></h1>
+<p>Practical computer education for students, job seekers and anyone who wants to improve their digital skills.</p>
+<div class="btns"><a class="btn primary" href="#courses">Explore Courses</a><a class="btn outline" href="#contact">Enquire Now</a></div>
+</div>
+<div class="hero-card">
+<div class="card-top"><div class="big-logo">KCEC</div></div>
+<h3>Kapil Computer Education Centre</h3>
+<p>Near Panchayat Ghar, Nibali, Baghpat, Uttar Pradesh – 250601</p>
+<div class="stats"><div class="stat"><b>01+</b><small>Centre</small></div><div class="stat"><b>06+</b><small>Courses</small></div><div class="stat"><b>100%</b><small>Practical Focus</small></div></div>
+</div>
+</div>
+</section>
 
-<section id="courses"><h2>Courses & Fees</h2><p class="lead">These are sample fees; edit them to match your actual centre fee structure.</p>
+<section class="courses" id="courses">
+<div class="container">
+<div class="section-head"><div class="eyebrow">Our Courses</div><h2>Learn Skills That Matter</h2><p>Beginner-friendly and practical training designed for real-world computer use.</p></div>
 <div class="grid">
-<div class="course"><h3>Basic Computer Course</h3><p>Computer fundamentals, typing, internet and email.</p><div class="price">₹1,500</div><small>3 Months</small></div>
-<div class="course"><h3>CCC Preparation</h3><p>Computer concepts, office tools and exam practice.</p><div class="price">₹1,800</div><small>3 Months</small></div>
-<div class="course"><h3>DCA</h3><p>Office applications, internet, database and practical work.</p><div class="price">₹3,500</div><small>6 Months</small></div>
-<div class="course"><h3>ADCA</h3><p>Advanced office, applications and practical projects.</p><div class="price">₹5,500</div><small>12 Months</small></div>
-<div class="course"><h3>Tally + GST</h3><p>Accounting basics, Tally practice and GST concepts.</p><div class="price">₹2,500</div><small>3 Months</small></div>
-<div class="course"><h3>Typing & Digital Skills</h3><p>Hindi/English typing, online forms and digital skills.</p><div class="price">₹1,200</div><small>2 Months</small></div>
-</div></section>
+<article class="course"><div class="icon">💻</div><h3>Basic Computer Course</h3><p>Computer fundamentals, Windows, typing, files, internet and everyday digital skills.</p></article>
+<article class="course"><div class="icon">📄</div><h3>MS Office</h3><p>Learn Word, Excel and PowerPoint through practical exercises and projects.</p></article>
+<article class="course"><div class="icon">⌨️</div><h3>Hindi & English Typing</h3><p>Improve typing speed and accuracy with regular guided practice.</p></article>
+<article class="course"><div class="icon">🌐</div><h3>Internet & Digital Skills</h3><p>Email, online forms, safe browsing, digital services and useful online tools.</p></article>
+<article class="course"><div class="icon">📊</div><h3>Advanced Excel</h3><p>Work with formulas, tables, charts and practical office spreadsheets.</p></article>
+<article class="course"><div class="icon">🎓</div><h3>Certificate Training</h3><p>Structured learning with practical assessment and course completion support.</p></article>
+</div>
+</div>
+</section>
 
-<section id="admission"><h2>Online Admission / Enquiry</h2><p class="lead">Submit the form to open WhatsApp with the enquiry details.</p>
-<div class="formgrid"><form onsubmit="wa(event)"><label>Student Name</label><input id="name" required><label>Mobile Number</label><input id="mobile" required>
-<label>Course</label><select id="course"><option>Basic Computer Course</option><option>CCC Preparation</option><option>DCA</option><option>ADCA</option><option>Tally + GST</option><option>Typing & Digital Skills</option></select>
-<label>Message</label><textarea id="msg" rows="4"></textarea><button class="btn gold" type="submit">Send on WhatsApp</button></form>
-<div class="card" style="background:#071a4b;color:white"><h3>Why Choose KCEC?</h3><p>✓ Practical training</p><p>✓ Course guidance</p><p>✓ Student-friendly learning</p><p>✓ Certificate support</p><p><b>WhatsApp:</b> +91 83680 47505</p></div></div></section>
+<section id="about">
+<div class="container about-grid">
+<div>
+<div class="section-head" style="text-align:left;margin:0"><div class="eyebrow">Why KCEC</div><h2>Practical learning for a digital future.</h2><p>Our focus is simple: learn the concept, practise it, and use the skill confidently.</p></div>
+<div class="checks">
+<div class="check"><b>✓</b><span>Practical computer training</span></div>
+<div class="check"><b>✓</b><span>Beginner-friendly learning approach</span></div>
+<div class="check"><b>✓</b><span>Useful skills for study and office work</span></div>
+<div class="check"><b>✓</b><span>Personal guidance and regular practice</span></div>
+</div>
+</div>
+<div class="about-box"><h3>Kapil Computer Education Centre</h3><p>Helping learners develop useful computer and digital skills in Nibali, Baghpat.</p><div class="btns" style="margin-top:25px"><a class="btn primary" href="#contact">Join / Enquire</a></div></div>
+</div>
+</section>
 
-<section id="verify"><h2>Certificate Verification</h2><p class="lead">Enter a certificate number to test the demo verification.</p>
-<div class="verify"><label>Certificate Number</label><input id="cert" placeholder="KCEC-2026-001"><button class="btn gold" onclick="verify()">Verify Certificate</button><div id="res" class="result"></div>
-<p><small>Note: This GitHub Pages version uses a demo browser-side list. A real secure verification system needs a database/backend.</small></p></div></section>
+<section class="contact" id="contact">
+<div class="container">
+<div class="section-head"><div class="eyebrow">Contact KCEC</div><h2>Start Your Learning Journey</h2><p>Send an enquiry and we will help you choose a suitable course.</p></div>
+<div class="contact-grid">
+<div class="info">
+<h3>Contact Details</h3>
+<div class="info-item"><small>Centre</small><b>Kapil Computer Education Centre (KCEC)</b></div>
+<div class="info-item"><small>Address</small><b>Near Panchayat Ghar, Nibali, Baghpat, Uttar Pradesh – 250601</b></div>
+<div class="info-item"><small>Phone / WhatsApp</small><a href="tel:+918368047505">+91 83680 47505</a></div>
+<div class="info-item"><small>Email</small><a href="mailto:nehrakapi175@gmail.com">nehrakapi175@gmail.com</a></div>
+</div>
+<div class="form">
+<h3>Quick Enquiry</h3>
+<form onsubmit="sendWhatsApp(event)">
+<input id="name" required placeholder="Student Name">
+<input id="phone" required placeholder="Mobile Number">
+<select id="course" required><option value="">Select Course</option><option>Basic Computer Course</option><option>MS Office</option><option>Hindi & English Typing</option><option>Internet & Digital Skills</option><option>Advanced Excel</option><option>Certificate Training</option></select>
+<textarea id="message" placeholder="Your message (optional)"></textarea>
+<button class="submit" type="submit">Send Enquiry on WhatsApp</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
 
-<section class="contact" id="contact"><div class="contact-in"><h2>Contact KCEC</h2><div class="contactgrid">
-<div>📍<br><b>Address</b><br>Near Panchayat Ghar, Nibali,<br>Baghpat, UP – 250601</div>
-<div>📞<br><b>Phone / WhatsApp</b><br><a href="tel:+918368047505">+91 83680 47505</a></div>
-<div>✉️<br><b>Email</b><br><a href="mailto:nehrakapil75@gmail.com">nehrakapil75@gmail.com</a></div></div></div></section>
-<footer>© 2026 Kapil Computer Education Centre (KCEC). All Rights Reserved.</footer>
-
+<a class="float" href="https://wa.me/918368047505?text=Hello%20KCEC%2C%20I%20want%20information%20about%20your%20computer%20courses." target="_blank">💬 WhatsApp</a>
+<footer><div class="container footer"><div><strong>KCEC — Kapil Computer Education Centre</strong><small>Learn • Practice • Achieve</small></div><small>© 2026 KCEC. All rights reserved.</small></div></footer>
 <script>
-function wa(e){e.preventDefault();let n=document.getElementById('name').value,m=document.getElementById('mobile').value,c=document.getElementById('course').value,x=document.getElementById('msg').value;
-let t=`KCEC Admission Enquiry
-
-Student Name: ${n}
-Mobile: ${m}
-Course: ${c}
-Message: ${x}`;window.open('https://wa.me/918368047505?text='+encodeURIComponent(t),'_blank')}
-const db={'KCEC-2026-001':{name:'Demo Student',course:'DCA',date:'08 August 2026',status:'Valid'}};
-function verify(){let n=document.getElementById('cert').value.trim().toUpperCase(),r=document.getElementById('res');r.style.display='block';if(db[n]){let x=db[n];r.className='result ok';r.innerHTML=`<b>✓ Certificate Verified</b><br>Name: ${x.name}<br>Course: ${x.course}<br>Issue Date: ${x.date}<br>Status: ${x.status}`}else{r.className='result bad';r.innerHTML='<b>Certificate not found.</b><br>Please check the number or contact KCEC.'}}
-</script></body></html>
+function sendWhatsApp(e){
+ e.preventDefault();
+ const n=document.getElementById('name').value.trim(),p=document.getElementById('phone').value.trim(),c=document.getElementById('course').value,m=document.getElementById('message').value.trim();
+ const text=`Hello KCEC,%0A%0AName: ${encodeURIComponent(n)}%0AMobile: ${encodeURIComponent(p)}%0ACourse: ${encodeURIComponent(c)}%0AMessage: ${encodeURIComponent(m||'Please share course details.')}`;
+ window.open('https://wa.me/918368047505?text='+text,'_blank');
+}
+</script>
+</body>
+</html>
