@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Kapil Computer Education Centre (KCEC), Nibali, Uttar Pradesh — computer education and skill development courses.">
+<title>KCEC | Kapil Computer Education Centre</title>
+<style>
+:root{
+  --navy:#071a3d; --navy2:#0d2b5f; --gold:#d6a43a; --gold2:#f4d27a;
+  --cream:#fbf8f0; --white:#fff; --text:#182235; --muted:#667085;
+  --shadow:0 18px 45px rgba(7,26,61,.12); --radius:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:var(--cream);line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:100;background:rgba(7,26,61,.96);backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid rgba(244,210,122,.25)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800}
+.logo{width:50px;height:50px;border:2px solid var(--gold2);border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#102e63,#06132d);box-shadow:inset 0 0 0 3px rgba(214,164,58,.18)}
+.logo span{font-family:Georgia,serif;color:var(--gold2);font-size:16px;font-weight:900}
+.brand small{display:block;color:#dbe5f5;font-size:11px;letter-spacing:1.3px;font-weight:600}
+.brand strong{font-size:16px;letter-spacing:.3px}
+nav{display:flex;gap:24px;align-items:center}
+nav a{font-size:14px;color:#e8eef8}
+nav a:hover{color:var(--gold2)}
+.menu{display:none;background:none;border:0;color:white;font-size:28px}
+.hero{padding:92px 0 72px;background:
+ radial-gradient(circle at 80% 20%,rgba(214,164,58,.20),transparent 30%),
+ linear-gradient(135deg,#071a3d 0%,#0c2b60 65%,#12376f 100%);color:white;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:20px;border:1px solid rgba(244,210,122,.25);border-radius:28px;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center;position:relative;z-index:2}
+.kicker{color:var(--gold2);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:13px}
+h1{font-family:Georgia,serif;font-size:clamp(42px,6vw,72px);line-height:1.03;margin:12px 0 18px}
+.hero p{font-size:18px;color:#dbe5f5;max-width:650px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{padding:13px 21px;border-radius:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;border:1px solid transparent}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#071a3d}
+.btn-outline{border-color:rgba(244,210,122,.6);color:#fff}
+.btn:hover{transform:translateY(-2px)}
+.hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(244,210,122,.3);padding:28px;border-radius:24px;box-shadow:var(--shadow)}
+.hero-card .crest{width:110px;height:110px;margin:auto;border-radius:50%;display:grid;place-items:center;border:4px solid var(--gold2);background:#071a3d;box-shadow:0 0 0 8px rgba(244,210,122,.08)}
+.crest b{font-family:Georgia,serif;color:var(--gold2);font-size:26px}
+.hero-card h3{text-align:center;margin:18px 0 4px}
+.hero-card p{text-align:center;font-size:14px}
+section{padding:78px 0}
+.section-head{text-align:center;max-width:720px;margin:0 auto 40px}
+.section-head .eyebrow{color:#a87511;font-weight:800;text-transform:uppercase;letter-spacing:1.7px;font-size:12px}
+.section-head h2{font-family:Georgia,serif;font-size:38px;color:var(--navy);margin:7px 0 10px}
+.section-head p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid #eadfc8;border-radius:var(--radius);padding:26px;box-shadow:0 10px 30px rgba(7,26,61,.06)}
+.icon{width:48px;height:48px;border-radius:14px;background:#fff6df;color:#9a6c0e;display:grid;place-items:center;font-size:22px;margin-bottom:16px}
+.card h3{color:var(--navy);margin-bottom:6px}
+.card p{color:var(--muted);font-size:14px}
+.course-meta{display:flex;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px solid #eee5d5;font-size:13px;font-weight:700}
+.about{background:#fff}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about-box{padding:34px;border-radius:24px;background:linear-gradient(145deg,#071a3d,#0f326d);color:white;box-shadow:var(--shadow);border:1px solid rgba(214,164,58,.35)}
+.about-box h3{font-family:Georgia,serif;font-size:30px;color:var(--gold2);margin-bottom:12px}
+.about-box p{color:#dbe5f5}
+.list{margin-top:20px;display:grid;gap:11px}
+.list div{display:flex;gap:10px;align-items:flex-start}
+.check{color:var(--gold2);font-weight:900}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:24px}
+.stat{padding:18px;background:rgba(255,255,255,.07);border-radius:15px;text-align:center}
+.stat strong{display:block;font-size:26px;color:var(--gold2)}
+.verify{background:linear-gradient(180deg,#f6f0e2,#fff)}
+.verify-box{max-width:760px;margin:auto;background:#fff;border:1px solid #e7dcc6;padding:34px;border-radius:24px;box-shadow:var(--shadow)}
+.form-row{display:flex;gap:10px}
+input{width:100%;padding:14px 15px;border:1px solid #d9d0bf;border-radius:12px;font-size:16px;outline:none}
+input:focus{border-color:var(--gold)}
+.notice{margin-top:14px;color:var(--muted);font-size:13px}
+.contact{background:var(--navy);color:white}
+.contact .section-head h2{color:white}.contact .section-head p{color:#cdd8e9}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.contact-card{padding:28px;border:1px solid rgba(244,210,122,.22);background:rgba(255,255,255,.05);border-radius:20px}
+.contact-card h3{color:var(--gold2);margin-bottom:10px}
+.contact-card p{color:#dbe5f5}
+footer{background:#041027;color:#b8c5da;text-align:center;padding:25px 0;font-size:13px}
+footer strong{color:#fff}
+@media(max-width:800px){
+ nav{display:none;position:absolute;top:76px;left:0;right:0;background:#071a3d;padding:18px 5%;flex-direction:column;align-items:flex-start}
+ nav.open{display:flex}.menu{display:block}
+ .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+ .cards{grid-template-columns:1fr}
+ .hero{padding-top:65px}.hero-card{max-width:440px;margin:auto}
+ .stats{grid-template-columns:1fr 1fr 1fr}
+}
+@media(max-width:520px){
+ .stats{grid-template-columns:1fr}
+ .form-row{flex-direction:column}
+ section{padding:58px 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home">
+      <div class="logo"><span>KCEC</span></div>
+      <div><strong>KAPIL COMPUTER EDUCATION CENTRE</strong><small>LEARN • PRACTICE • ACHIEVE</small></div>
+    </a>
+    <button class="menu" aria-label="Open menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#about">About</a>
+      <a href="#verify">Certificate</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <div class="kicker">KCEC • Nibali, Uttar Pradesh</div>
+      <h1>Build Skills.<br><span style="color:var(--gold2)">Build Your Future.</span></h1>
+      <p>Practical computer education for students, job seekers and anyone who wants to improve their digital skills.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="#courses">Explore Courses</a>
+        <a class="btn btn-outline" href="#contact">Enquire Now</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="crest"><b>KCEC</b></div>
+      <h3>Kapil Computer Education Centre</h3>
+      <p>Near Panchayat Ghar, Nibali, Baghpat, Uttar Pradesh - 250601</p>
+      <div class="stats">
+        <div class="stat"><strong>01+</strong><span>Centre</span></div>
+        <div class="stat"><strong>06+</strong><span>Courses</span></div>
+        <div class="stat"><strong>100%</strong><span>Practical Focus</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="courses">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Our Courses</div>
+      <h2>Learn Skills That Matter</h2>
+      <p>Choose a course according to your learning and career goals.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><div class="icon">💻</div><h3>Basic Computer</h3><p>Computer fundamentals, Windows, files, internet and everyday digital skills.</p><div class="course-meta"><span>3 Months</span><span>₹1,500*</span></div></article>
+      <article class="card"><div class="icon">📊</div><h3>MS Office</h3><p>Word, Excel, PowerPoint and practical office-work skills.</p><div class="course-meta"><span>2 Months</span><span>₹1,500*</span></div></article>
+      <article class="card"><div class="icon">📈</div><h3>Advanced Excel</h3><p>Formulas, functions, data handling, reports and practical spreadsheets.</p><div class="course-meta"><span>2 Months</span><span>₹2,000*</span></div></article>
+      <article class="card"><div class="icon">🧾</div><h3>Tally + GST</h3><p>Accounting basics, Tally workflow and GST-oriented practical training.</p><div class="course-meta"><span>3 Months</span><span>₹3,000*</span></div></article>
+      <article class="card"><div class="icon">🎨</div><h3>DTP</h3><p>Design and document preparation using common desktop publishing workflows.</p><div class="course-meta"><span>3 Months</span><span>₹2,500*</span></div></article>
+      <article class="card"><div class="icon">⌨️</div><h3>Typing & Digital Skills</h3><p>Hindi/English typing, internet use, email and digital productivity.</p><div class="course-meta"><span>1–2 Months</span><span>₹700+*</span></div></article>
+    </div>
+    <p style="text-align:center;color:#777;font-size:12px;margin-top:18px">*Fees shown are sample prices and can be changed by the centre.</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div>
+      <div class="section-head" style="text-align:left;margin:0">
+        <div class="eyebrow">About KCEC</div>
+        <h2>Practical learning, simple guidance.</h2>
+        <p>KCEC is designed as a local computer education centre focused on useful, hands-on digital skills.</p>
+      </div>
+      <div class="list">
+        <div><span class="check">✓</span><span>Beginner-friendly computer training</span></div>
+        <div><span class="check">✓</span><span>Practical assignments and assessments</span></div>
+        <div><span class="check">✓</span><span>Course-completion certificate issued by KCEC</span></div>
+        <div><span class="check">✓</span><span>Support for students and job-focused learners</span></div>
+      </div>
+    </div>
+    <div class="about-box">
+      <h3>Our Promise</h3>
+      <p>We aim to help learners become confident with computers through regular practice and easy-to-understand training.</p>
+      <div class="stats">
+        <div class="stat"><strong>Learn</strong><span>Step by step</span></div>
+        <div class="stat"><strong>Practice</strong><span>Hands on</span></div>
+        <div class="stat"><strong>Achieve</strong><span>Keep growing</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="verify" id="verify">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Certificate Verification</div>
+      <h2>Verify a KCEC Certificate</h2>
+      <p>Enter a certificate number to check its status. Connect this form to your database/verification page when your system is ready.</p>
+    </div>
+    <div class="verify-box">
+      <div class="form-row">
+        <input id="cert" placeholder="Example: KCEC/2026/0001" aria-label="Certificate number">
+        <button class="btn btn-gold" onclick="verifyCert()">Verify</button>
+      </div>
+      <div id="result" class="notice"></div>
+      <p class="notice">This website template does not claim Government/NIELIT accreditation. KCEC certificates should be presented as private course-completion certificates unless the centre has the applicable official authorization/accreditation.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">Get in Touch</div>
+      <h2>Start Your Learning Journey</h2>
+      <p>Visit the centre or contact KCEC for admissions, course details and fees.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>📍 Centre Address</h3>
+        <p>KAPIL COMPUTER EDUCATION CENTRE (KCEC)<br>Near Panchayat Ghar, Nibali, Baghpat, Uttar Pradesh - 250601, India</p>
+      </div>
+      <div class="contact-card">
+        <h3>🗺️ Find Us</h3>
+        <p>Near Panchayat Ghar, Nibali, Baghpat, Uttar Pradesh - 250601</p>
+        <a class="btn btn-gold" style="margin-top:14px" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Kapil+Computer+Education+Centre+Near+Panchayat+Ghar+Nibali+250601">Open in Google Maps</a>
+      </div>
+      <div class="contact-card">
+        <h3>📞 Admissions</h3>
+        <p>Call or WhatsApp: <a href="tel:+918368047505" style="color:var(--gold2);font-weight:800">+91 83680 47505</a></p>
+        <p style="margin-top:8px">Email: <a href="mailto:nehrakapil75@gmail.com" style="color:var(--gold2);font-weight:800">nehrakapil75@gmail.com</a></p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
+          <a class="btn btn-gold" href="tel:+918368047505">Call Now</a>
+          <a class="btn btn-outline" target="_blank" rel="noopener" href="https://wa.me/918368047505?text=Hello%20KCEC%2C%20I%20want%20information%20about%20computer%20courses.">WhatsApp</a>
+          <a class="btn btn-outline" href="mailto:nehrakapil75@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container"><strong>KAPIL COMPUTER EDUCATION CENTRE (KCEC)</strong> • Nibali, Uttar Pradesh<br>© 2026 KCEC. All rights reserved.</div>
+</footer>
+
+<script>
+function verifyCert(){
+  const value=document.getElementById('cert').value.trim();
+  const result=document.getElementById('result');
+  if(!value){ result.textContent='Please enter a certificate number.'; return; }
+  result.textContent='Verification system is ready to be connected to the KCEC certificate database. Certificate entered: '+value;
+}
+</script>
+</body>
+</html>
